@@ -1,0 +1,2 @@
+# -Cluster-based-XGBoost-SHAP-for-HK-Extreme-Precipitation-Attribution
+Trends: HKO data (1985–2025) shows rising Magnitude, Frequency &amp; Duration; Timing is stable.  Clusters: PCA grouped 3 zones; steep/high areas see most rain.  Drivers: XGBoost-SHAP proves urban growth drives Mag/Freq, while SST/humidity drive Duration/Timing.  Impact: NW HK "upgraded" by urban sprawl. Local temp now beats SST as a key driver.
